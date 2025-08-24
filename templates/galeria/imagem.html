@@ -1,10 +1,8 @@
 {% extends 'galeria/base.html' %}
 {% load static %}
 {% block content %}
-<div class="pagina-inicial">
-    {% include 'galeria/partials/_header.html'%}
     <main class="principal">
-        {% include 'galeria/partials/_menuLateral.html'%}
+        {% include 'partials/_menuLateral.html'%}
             <section class="conteudo">
                 <section class="imagem">
                     <div class="imagem__conteudo">
@@ -24,5 +22,4 @@
                 </section>
             </section>
         </main>
-    </div>
 {% endblock %}
